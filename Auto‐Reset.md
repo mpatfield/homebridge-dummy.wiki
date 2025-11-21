@@ -6,7 +6,7 @@ In JSON, this is achieved via the `autoReset` object.
 | ------| ----------| ----- | ----------- |
 | autoReset.type | yes | N/A | One of `TIMEOUT`, `INTERVAL`, `CRON`, `SUNRISE`, `SUNSET`, `DAWN`, `DUSK`, `GOLDEN_HOUR`, `NIGHT` |
 | autoReset.time | no | `TIMEOUT`/`INTERVAL` | Triggers the accessory after this amount of time |
-| autoReset.units | no | `TIMEOUT`/`INTERVAL` | The time units (`MILLISECONDS`, `SECONDS`, `MINUTES`, or `HOURS`) |
+| autoReset.units | no | `TIMEOUT`/`INTERVAL` | The time units (`MILLISECONDS`/`SECONDS`/`MINUTES`/`HOURS`) |
 | autoReset.random | no | `TIMEOUT`/`INTERVAL` | If true, time will be randomized with a max value of `autoReset.time` |
 | autoReset.cron | no | `CRON` | `@secondly`, `@minutely`, `@hourly`, `@daily`, `@weekly`, `@weekdays`, `@weekends`, `@monthly`, `@yearly`, or `CUSTOM_CRON` |
 | autoReset.cronCustom | no | `CRON` | Required if `autoReset.cron` is `CUSTOM_CRON` — see [crontab.guru](http://crontab.guru) for help |
