@@ -3,3 +3,4 @@
 ### [JSON Configuration](https://github.com/mpatfield/homebridge-dummy/wiki/JSON-Configuration)
 ### [Accessories](https://github.com/mpatfield/homebridge-dummy/wiki/Accessories)
 ### [Groups](https://github.com/mpatfield/homebridge-dummy/wiki/Groups)
+### [HOOBS](https://github.com/mpatfield/homebridge-dummy/wiki/HOOBS)
