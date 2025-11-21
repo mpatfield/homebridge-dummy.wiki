@@ -3,6 +3,7 @@
 ### [Accessories](https://github.com/mpatfield/homebridge-dummy/wiki/Accessories)
 ### [Groups](https://github.com/mpatfield/homebridge-dummy/wiki/Groups)
 ### [Schedule](https://github.com/mpatfield/homebridge-dummy/wiki/Schedule)
+### [Limiter](https://github.com/mpatfield/homebridge-dummy/wiki/Limiter)
 ### [Auto-Reset](https://github.com/mpatfield/homebridge-dummy/wiki/Auto%E2%80%90Reset)
 ### [JSON Configuration](https://github.com/mpatfield/homebridge-dummy/wiki/JSON-Configuration)
 ### [HOOBS](https://github.com/mpatfield/homebridge-dummy/wiki/HOOBS)
