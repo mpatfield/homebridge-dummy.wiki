@@ -4,7 +4,6 @@ Here are some additional values that you can change:
 | ----- | -------------- | ---------------- |
 | defaultState | Lightbulb / Outlet / Switch | 'on' / 'off' |
 | defaultBrightness | Lightbulb | If set, the lightbulb will have additional dimmer settings with this default brightness percentage |
-| fadeOut | Lightbulb | Transition smoothly instead of abruptly from on to off. Requires `defaultBrightness` and `autoReset` to be defined |
 | defaultLockState | LockMechanism | 'locked' / 'unlocked' |
 | defaultPosition | Door / GarageDoorOpener / Window / WindowCovering | 'open' / 'closed' |
 | temperatureUnits | Thermostat | 'C' / 'F' |
