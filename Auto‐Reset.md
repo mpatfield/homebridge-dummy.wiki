@@ -2,14 +2,25 @@
 
 In JSON, this is achieved via the `autoReset` object.
 
-| Field | Required? | Types | Description |
-| ------| ----------| ----- | ----------- |
-| autoReset.type | yes | N/A | One of `TIMEOUT`, `INTERVAL`, `CRON`, `SUNRISE`, `SUNSET`, `DAWN`, `DUSK`, `GOLDEN_HOUR`, `NIGHT` |
-| autoReset.time | no | `TIMEOUT`/`INTERVAL` | Triggers the accessory after this amount of time |
-| autoReset.units | no | `TIMEOUT`/`INTERVAL` | The time units (`MILLISECONDS`/`SECONDS`/`MINUTES`/`HOURS`) |
-| autoReset.random | no | `TIMEOUT`/`INTERVAL` | If true, time will be randomized with a max value of `autoReset.time` |
-| autoReset.cron | no | `CRON` | `@secondly`, `@minutely`, `@hourly`, `@daily`, `@weekly`, `@weekdays`, `@weekends`, `@monthly`, `@yearly`, or `CUSTOM_CRON` |
-| autoReset.cronCustom | no | `CRON` | Required if `autoReset.cron` is `CUSTOM_CRON` — see [crontab.guru](http://crontab.guru) for help |
-| autoReset.offset | no | `SUNRISE`/`SUNSET`/`DAWN`/ `DUSK`/`GOLDEN_HOUR`/`NIGHT` | Add or subtract this value in minutes from the calculated sun position |
-| autoReset.latitude | no | `SUNRISE`/`SUNSET`/`DAWN`/ `DUSK`/`GOLDEN_HOUR`/`NIGHT` | Required to calculate sun position |
-| autoReset.longitude | no | `SUNRISE`/`SUNSET`/`DAWN`/ `DUSK`/`GOLDEN_HOUR`/`NIGHT` | Required to calculate sun position |
+Valid values for `autoReset.type` are:
+- `TIMEOUT`
+- `INTERVAL`
+- `CRON`
+- `SUNRISE`
+- `SUNSET`
+- `DAWN`
+- `DUSK`
+- `GOLDEN_HOUR`
+- `NIGHT`
+
+
+| Field | Types | Description |
+| ------| ----- | ----------- |
+| autoReset.time | `TIMEOUT`/`INTERVAL` | Triggers the accessory after this amount of time |
+| autoReset.units | `TIMEOUT`/`INTERVAL` | The time units (`MILLISECONDS`/`SECONDS`/`MINUTES`/`HOURS`) |
+| autoReset.random | `TIMEOUT`/`INTERVAL` | If true, time will be randomized with a max value of `autoReset.time` |
+| autoReset.cron | `CRON` | `@secondly`, `@minutely`, `@hourly`, `@daily`, `@weekly`, `@weekdays`, `@weekends`, `@monthly`, `@yearly`, or `CUSTOM_CRON` |
+| autoReset.cronCustom | `CRON` | Required if `autoReset.cron` is `CUSTOM_CRON` — see [crontab.guru](http://crontab.guru) for help |
+| autoReset.offset | `SUNRISE`/`SUNSET`/`DAWN`/ `DUSK`/`GOLDEN_HOUR`/`NIGHT` | Add or subtract this value in minutes from the calculated sun position |
+| autoReset.latitude | `SUNRISE`/`SUNSET`/`DAWN`/ `DUSK`/`GOLDEN_HOUR`/`NIGHT` | Required to calculate sun position |
+| autoReset.longitude | `SUNRISE`/`SUNSET`/`DAWN`/ `DUSK`/`GOLDEN_HOUR`/`NIGHT` | Required to calculate sun position |
