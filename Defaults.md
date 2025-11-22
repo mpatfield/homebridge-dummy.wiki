@@ -1,4 +1,4 @@
-Here are some additional values that you can change:
+You can alter default values for accessories using the following fields.
 
 | Field | Accessory Type | Available Values |
 | ----- | -------------- | ---------------- |
