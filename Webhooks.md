@@ -1,0 +1,73 @@
+## Webhooks
+
+You can enable webhooks on an accessory by choosing `Enable Webhooks` in the config UI or setting `enableWebhooks` to `true` in the JSON config.
+
+If at least one accessory has webhooks enabled, then Homebridge Dummy will start a webhook server on startup. The default port is `63743`, e.g., `http://localhost:63743/`. To change the port, add `webhookPort` to the top-level Homebridge Dummy config.
+
+Incoming requests must include the `id` of the accessory. The accessory `id` can be found in the plugin JSON config.
+
+You can `get`, `set`, or `sync` the value of the accessory. `set` and `sync` commands require a `value` to set.
+
+Here are the possible characteristics for `get` or `set`/`sync` and their respective valid `value`
+
+| Characteristic | Valid Values |
+| -------------- | ------------ |
+| Brightness | number between 0-100 |
+| LockTargetState | 0 (UNSECURED) or 1 (SECURED) |
+| On | true or false |
+| TargetHeatingCoolingState | 0 (OFF), 1 (HEAT), 2 (COOL), 3 (AUTO) |
+| TargetPosition | number between 0-100 |
+| TargetTemperature | number between 10°C and 38°C (or custom set min/max defaults) |
+
+`sync` is identical to `set` except that no commands are executed. This can be useful for situations where you want to avoid a looping behavior between the dummy accessory and source.
+
+### Using GET Requests
+
+Here is an example to get the on/off state for a switch:
+
+```
+http://localhost:63743/?id=ACCESSORY_ID&get=On
+```
+
+Returns `{ "value": false }`
+
+And here is an example to set the brightness of a lightbulb:
+
+```
+http://localhost:63743/?id=ACCESSORY_ID&set=Brightness&value=42
+```
+
+Returns `{ "success": "Accessory Name is on, brightness is 42%" }`
+
+### Using POST Requests
+
+POST requests must be valid JSON. Here is an example of the JSON needed to get the on/off state for a switch:
+
+```json
+{
+    "id": "ACCESSORY_ID",
+    "get": "On"
+}
+```
+
+Here's how you would call it from the command line:
+
+```
+curl -X POST http://localhost:63743/ -H "Content-Type: application/json" -d '{"id": "ACCESSORY_ID", "get": "On" }
+```
+
+Here is an example of the JSON needed to set the brightness of a lightbulb:
+
+```json
+{
+    "id": "ACCESSORY_ID",
+    "set": "Brightness",
+    "value": 42
+}
+```
+
+Here's how you would call it from the command line:
+
+```
+curl -X POST http://localhost:63743/ -H "Content-Type: application/json" -d '{"id": "ACCESSORY_ID", "set": "Brightness", "value": 42 }
+```
