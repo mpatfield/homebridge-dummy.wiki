@@ -17,7 +17,7 @@ Here are the possible characteristics for `get` or `set`/`sync` and their respec
 | On | true or false |
 | TargetHeatingCoolingState | 0 (OFF), 1 (HEAT), 2 (COOL), 3 (AUTO) |
 | TargetPosition | number between 0-100 |
-| TargetTemperature | number between 10°C and 38°C (or custom set min/max defaults) |
+| TargetTemperature | number between 10°C and 38°C (or custom set [min/max values](https://github.com/mpatfield/homebridge-dummy/wiki/Additional-Settings)) |
 
 `sync` is identical to `set` except that no commands are executed. This can be useful for situations where you want to avoid a looping behavior between the dummy accessory and source.
 
