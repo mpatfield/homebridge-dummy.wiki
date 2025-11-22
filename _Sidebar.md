@@ -9,6 +9,7 @@
 * [Commands](https://github.com/mpatfield/homebridge-dummy/wiki/Commands)
 * [Sensors](https://github.com/mpatfield/homebridge-dummy/wiki/Sensors)
 * [Webhooks](https://github.com/mpatfield/homebridge-dummy/wiki/Webhooks)
+* [Trigger Conditions](https://github.com/mpatfield/homebridge-dummy/wiki/Trigger-Conditions)
 * [Limiter](https://github.com/mpatfield/homebridge-dummy/wiki/Limiter)
 * [Defaults](https://github.com/mpatfield/homebridge-dummy/wiki/Defaults)
 * [Environment Variables](https://github.com/mpatfield/homebridge-dummy/wiki/Environment-Variables)
