@@ -8,6 +8,6 @@
 ### [Commands](https://github.com/mpatfield/homebridge-dummy/wiki/Commands)
 ### [Sensors](https://github.com/mpatfield/homebridge-dummy/wiki/Sensors)
 ### [Webhooks](https://github.com/mpatfield/homebridge-dummy/wiki/Webhooks)
-### [Additional Settings](https://github.com/mpatfield/homebridge-dummy/wiki/Additional-Settings)
+### [Defaults](https://github.com/mpatfield/homebridge-dummy/wiki/Defaults)
 ### [Limiter](https://github.com/mpatfield/homebridge-dummy/wiki/Limiter)
 ### [JSON Configuration](https://github.com/mpatfield/homebridge-dummy/wiki/JSON-Configuration)
