@@ -4,10 +4,10 @@ In JSON, this is achieved via the following fields:
 
 | Field | Accessory Type | Description |
 | ------| -------------- | ----------- |
-| commandOn | `Lightbulb`/`Outlet`/`Switch`/`Thermostat` | When accessory turns on |
-| commandOff | `Lightbulb`/`Outlet`/`Switch`/`Thermostat` | When accessory turns off |
-| commandLock | `LockMechanism` | When mechanism is locked |
-| commandUnlock | `LockMechanism` | When mechanism is unlocked |
-| commandOpen | `Door`/`GarageDoorOpener`/`Window`/`WindowCovering` | When accessory is opened |
-| commandClose | `Door`/`GarageDoorOpener`/`Window`/`WindowCovering` | When accessory is closed |
-| commandTemperature | `Thermostat` | When temperature is changed |
+| commandOn | Lightbulb / Outlet / Switch / Thermostat | When accessory turns on |
+| commandOff | Lightbulb / Outlet / Switch / Thermostat | When accessory turns off |
+| commandLock | LockMechanism | When mechanism is locked |
+| commandUnlock | LockMechanism | When mechanism is unlocked |
+| commandOpen | Door / GarageDoorOpener / Window / WindowCovering | When accessory is opened |
+| commandClose | Door / GarageDoorOpener / Window / WindowCovering | When accessory is closed |
+| commandTemperature | Thermostat | When temperature is changed |
