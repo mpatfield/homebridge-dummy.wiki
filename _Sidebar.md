@@ -10,5 +10,5 @@
 ### [Webhooks](https://github.com/mpatfield/homebridge-dummy/wiki/Webhooks)
 ### [Limiter](https://github.com/mpatfield/homebridge-dummy/wiki/Limiter)
 ### [Defaults](https://github.com/mpatfield/homebridge-dummy/wiki/Defaults)
-### [Additional Settings](https://github.com/mpatfield/homebridge-dummy/wiki/Defaults)
+### [Additional Settings](https://github.com/mpatfield/homebridge-dummy/wiki/Additional-Settings)
 ### [JSON Configuration](https://github.com/mpatfield/homebridge-dummy/wiki/JSON-Configuration)
