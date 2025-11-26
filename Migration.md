@@ -19,7 +19,7 @@ Best for situations where you only have a few Homebridge Dummy accessories and H
 1) Update Homebridge Dummy to the latest version
 2) ⚠️ Restart BOTH Homebridge Service AND Homebridge UI, otherwise you will experience issues with Homebridge Dummy configuration
 3) Click on the icon to configure the Homebridge Dummy plugin in the Homebridge UI
-4) When prompted, click the button to migrate accessories "Automatically"
+4) When asked if you are upgrading from a prior version, click "Yes", then click the button to migrate accessories "Automatically"
 5) Restart Homebridge for changes to take effect
 
 Important Notes:
