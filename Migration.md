@@ -47,6 +47,8 @@ You are now free to create new accessories as you want in the new Homebridge Dum
 
 ⚠️ Please let me know if this flow works for you by dropping a note in the [Discord](https://discord.com/channels/432663330281226270/1406798847279366214) channel so I can remove the "Experimental" tag.
 
-### Problems?
+## Problems? Questions?
 
 If you see "Sorry, something went wrong with the accessory migration" or encounter other issues, please [create an issue](https://github.com/mpatfield/homebridge-dummy/issues/new?template=new-issue.md).
+
+You may also ask for help on the [Discord](https://discord.com/channels/432663330281226270/1406798847279366214) channel.
