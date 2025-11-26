@@ -14,9 +14,9 @@ Viola! When you arrive home, your door will unlock automatically without you hav
 
 ## Automate Non-iPhone Users Arriving/Leaving
 
-Do you have a girlfriend with an Android phone? My first question is, why? My second question is, would you like to automate something in your Apple Home when she arrives or leaves?
+Do you have a girlfriend or boyfriend with an Android phone? My first question is, why? My second question is, would you like to automate something in your Apple Home when they arrive or leave?
 
-You can use the [Reachability](https://github.com/mpatfield/homebridge-dummy/wiki/Trigger-Conditions#reachabilitypresence) and use a fixed IP (preferred) or MAC Address to turn on/off a switch when she arrives or leaves, and use that switch as the basis for HomeKit automations.
+You can use the [Reachability](https://github.com/mpatfield/homebridge-dummy/wiki/Trigger-Conditions#reachabilitypresence) and use a fixed IP (preferred) or MAC Address to turn on/off a switch when they arrive or leave, and use that switch as the basis for HomeKit automations.
 
 ## Limit PS5 Time for your Kids
 
