@@ -4,42 +4,49 @@
 
 ## Why?
 
-The original Homebridge Dummy was written almost 10 years ago and uses the now deprecated [Accessory Plugin](https://developers.homebridge.io/#/api/accessory-plugins) architecture.
+The original Homebridge Dummy was written almost 10 years ago and uses the now-deprecated [Accessory Plugin](https://developers.homebridge.io/#/api/accessory-plugins) architecture.
 
 While this still works okay for now, migrating the code to use [Platform Plugins](https://developers.homebridge.io/#/api/platform-plugins) will future-proof Homebridge Dummy and allow for more modern and robust design patterns.
 
-The architecture used in v1.0 will make it much easier to improve and extend this plugin going forward and already includes several new features.
-
-## Drawbacks
+The architecture used in v1.0 will make it much easier to improve and extend this plugin going forward, and already includes several new features.
 
 Unfortunately, there is no built-in way to migrate existing accessory plugins to platform plugins. This means that all accessories will be considered "new" by HomeKit, so any existing automations or room setups will be lost.
 
-However, Homebridge Dummy will try to help migrate the accessory configurations to the new system to prevent you having to set them all up again in Homebridge.
+## Migrating All At Once
 
-## Migration Flow
+Best for situations where you only have a few Homebridge Dummy accessories and HomeKit scenes/automations. This is the simpler method, but it has the major drawback that you will lose all prior scenes and automations attached to Homebridge Dummy accessories and will need to set them up again.
 
-⚠️ Please make sure to restart both Homebridge Service AND Homebridge UI after upgrading to v1.0 or you will experience issues with Homebridge Dummy configuration.
+1) Update Homebridge Dummy to the latest version
+2) ⚠️ Restart BOTH Homebridge Service AND Homebridge UI, otherwise you will experience issues with Homebridge Dummy configuration
+3) Click on the icon to configure the Homebridge Dummy plugin in the Homebridge UI
+4) When prompted, click the button to migrate accessories "Automatically"
+5) Restart Homebridge for changes to take effect
 
-Once you have installed v1.0, click on the icon to configure the Homebridge Dummy plugin in the Homebridge UI and it will walk you through the necessary questionnaire.
+Important Notes:
+* ⚠️ If you are using child bridges with v0.9, you may need to restart Homebridge _twice_ for migrated accessories to show up correctly
+* You may safely ignore any "No plugin was found…" errors you see in the Homebridge logs — these should go away after a few Homebridge restarts
+* The first thing the migration flow does is create a backup called `config.json.bak` in your Homebridge directory — if all else fails, you can replace your `config.json` with the backup and downgrade to Homebridge Dummy v0.9 to restore your previous accessories
 
-Alternatively, you can add the following to "platforms" in your config.json
+## WORK IN PROGRESS, DO NOT TRY THIS YET Migrating Gradually — EXPERIMENTAL
 
-```json
-{
-    "name": "Homebridge Dummy",
-    "platform": "HomebridgeDummy",
-    "migrationNeeded": true
-}
-```
+If you have a lot of Homebridge Dummy accessories or HomeKit scenes/automations, this method will let you keep everything working by running the old version (Homebridge Dummy Legacy v0.9.2) and the new version (Homebridge Dummy v1.0+) in parallel. That way, you can take advantage of the new features available without disrupting your current setup, and take your time migrating accessories one at a time.
 
-You will need to restart Homebridge after completing the flow for changes to take effect.
+1) Backup Homebridge! This is highly recommended in case the following steps don't work
+2) Disable Homebridge Dummy through your config UI — you do not need to restart Homebridge after
+3) Install Homebridge Dummy Legacy — search for "homebridge-dummy-legacy" in the config UI
+4) Restart Homebridge
 
-⚠️ If you are using child bridges with v0.9, you may need to restart Homebridge _twice_ for migrated accessories to show up correctly.
+🛑 STOP 🛑 — Do a sanity check at this point. Do you still see all your old Homebridge Dummy accessories and associated scenes/automations in the Home app? If so, continue. Otherwise, uninstall Homebridge Dummy Legacy and reenable Homebridge Dummy. Then start the process over.
 
-You may safely ignore any "No plugin was found…" errors you see in the Homebridge logs. These should go away after a few Homebridge restarts.
+5) Upgrade Homebridge Dummy to the latest version (v1.5 as of this writing) — DO NOT CONFIGURE YET
+6) ⚠️ Restart BOTH Homebridge Service AND Homebridge UI, otherwise you will experience issues with Homebridge Dummy configuration
+7) Click on the icon to configure the Homebridge Dummy plugin in the Homebridge UI
+8) Either choose "No" when asked if you are updating from a prior version, or "Manually" when asked how you'd like to migrate — DO NOT choose "Automatically"
+
+You are now free to create new accessories as you want in the new Homebridge Dummy and remove them from Homebridge Dummy Legacy as they are replaced. Once you have removed all accessories from Homebridge Dummy Legacy, you may safely uninstall that plugin.
+
+⚠️ Please let me know if this flow works for you by dropping a note in the [Discord](https://discord.com/channels/432663330281226270/1406798847279366214) channel so I can remove the "Experimental" tag.
 
 ### Problems?
 
-This is an experimental flow and may not work as intended. If you see "Sorry, something went wrong with the accessory migration" or encounter other issues, please [create an issue](https://github.com/mpatfield/homebridge-dummy/issues/new?template=new-issue.md).
-
-The first thing the flow does is create a backup called `config.json.bak` in your Homebridge directory. If all else fails, you can replace your `config.json` with the backup and downgrade to Homebridge Dummy v0.9 to restore your previous accessories.
+If you see "Sorry, something went wrong with the accessory migration" or encounter other issues, please [create an issue](https://github.com/mpatfield/homebridge-dummy/issues/new?template=new-issue.md).
