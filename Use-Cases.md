@@ -10,7 +10,7 @@ With Homebridge Dummy, you can bypass this extra step:
 2) In the Home app, create an automation — when "Unlock Door" turns on, unlock your physical door lock
 3) Create a second automation — when I arrive home, turn on "Unlock Door"
 
-Viola! When you arrive home, your door will unlock automatically without you having to confirm on your iPhone first
+Viola! When you arrive home, your door will unlock automatically without you having to confirm on your iPhone first.
 
 ## Automate Non-iPhone Users Arriving/Leaving
 
