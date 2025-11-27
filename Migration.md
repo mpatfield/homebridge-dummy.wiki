@@ -18,11 +18,11 @@ Best for situations where you only have a few Homebridge Dummy accessories and H
 
 1) Update Homebridge Dummy to the latest version
 2) ⚠️ Restart BOTH Homebridge Service AND Homebridge UI, otherwise you will experience issues with Homebridge Dummy configuration
-<img width="60%" src="https://github.com/user-attachments/assets/90a13db0-2a4f-43e5-8323-da0bc718ed08" />
+<img width="80%" src="https://github.com/user-attachments/assets/90a13db0-2a4f-43e5-8323-da0bc718ed08" />
 
 3) Click on the icon to configure the Homebridge Dummy plugin in the Homebridge UI
 4) When asked if you are upgrading from a prior version, click "Yes", then click the button to migrate accessories "Automatically"
-<img width="60%" src="https://github.com/user-attachments/assets/b6763753-48cd-4cd6-8bcf-6c0a3a4c31de" />
+<img width="80%" src="https://github.com/user-attachments/assets/b6763753-48cd-4cd6-8bcf-6c0a3a4c31de" />
 
 5) Restart Homebridge, and your accessories will be migrated
 
@@ -37,10 +37,10 @@ If you have a lot of Homebridge Dummy accessories or HomeKit scenes/automations,
 
 1) Backup your instance of Homebridge! This process is a bit experimental, so backing up is recommended in case it doesn't work out
 2) Disable Homebridge Dummy through your config UI — you do not need to restart Homebridge after disabling
-<img width="60%" src="https://github.com/user-attachments/assets/5b86f1e0-606a-4149-85e9-b37aa11fb5c5" />
+<img width="80%" src="https://github.com/user-attachments/assets/5b86f1e0-606a-4149-85e9-b37aa11fb5c5" />
 
 3) Install Homebridge Dummy Legacy v0.9.3 — search for "homebridge-dummy-legacy" in the config UI
-<img width="60%" src="https://github.com/user-attachments/assets/e7dde4d3-04b5-4bc4-8ccb-20835d6e33db" />
+<img width="80%" src="https://github.com/user-attachments/assets/e7dde4d3-04b5-4bc4-8ccb-20835d6e33db" />
 
 4) Restart Homebridge
 
@@ -48,16 +48,16 @@ If you have a lot of Homebridge Dummy accessories or HomeKit scenes/automations,
 
 5) Upgrade Homebridge Dummy to the latest version (v1.5 as of this writing) — DO NOT CONFIGURE YET
 6) ⚠️ Restart BOTH Homebridge Service AND Homebridge UI, otherwise you will experience issues with Homebridge Dummy configuration
-<img width="60%" src="https://github.com/user-attachments/assets/90a13db0-2a4f-43e5-8323-da0bc718ed08" />
+<img width="80%" src="https://github.com/user-attachments/assets/90a13db0-2a4f-43e5-8323-da0bc718ed08" />
 
 7) Re-enable Homebridge Dummy and Restart Homebridge
-<img width="60%" src="https://github.com/user-attachments/assets/41f29a12-6f5f-4db4-82e2-d9f547284738" />
+<img width="80%" src="https://github.com/user-attachments/assets/41f29a12-6f5f-4db4-82e2-d9f547284738" />
 
 8) Click on the icon to configure the Homebridge Dummy plugin in the Homebridge UI
-<img width="60%" src="https://github.com/user-attachments/assets/d6898491-91c9-4628-ad42-e958eacc37dc" />
+<img width="80%" src="https://github.com/user-attachments/assets/d6898491-91c9-4628-ad42-e958eacc37dc" />
 
 9) Either choose "No" when asked if you are updating from a prior version, or "Manually" when asked how you'd like to migrate — DO NOT choose "Automatically"
-<img width="60%" src="https://github.com/user-attachments/assets/2b2cf972-e81c-4d68-9be7-cd8472914f94" />
+<img width="80%" src="https://github.com/user-attachments/assets/2b2cf972-e81c-4d68-9be7-cd8472914f94" />
 
 You are now free to create new accessories as you want in the new Homebridge Dummy and remove them from Homebridge Dummy Legacy as they are replaced. Once you have removed all accessories from Homebridge Dummy Legacy, you may safely uninstall that plugin.
 
