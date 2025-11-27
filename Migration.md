@@ -36,6 +36,8 @@ If you have a lot of Homebridge Dummy accessories or HomeKit scenes/automations,
 <img width="680" height="167" alt="image" src="https://github.com/user-attachments/assets/5b86f1e0-606a-4149-85e9-b37aa11fb5c5" />
 
 3) Install Homebridge Dummy Legacy v0.9.3 — search for "homebridge-dummy-legacy" in the config UI
+<img width="680" height="224" alt="image" src="https://github.com/user-attachments/assets/e7dde4d3-04b5-4bc4-8ccb-20835d6e33db" />
+
 4) Restart Homebridge
 
 🛑 STOP 🛑 — Do a sanity check at this point. Do you still see all your old Homebridge Dummy accessories and associated scenes/automations in the Home app? If so, continue. Otherwise, uninstall Homebridge Dummy Legacy and reenable Homebridge Dummy. Then start the process over.
