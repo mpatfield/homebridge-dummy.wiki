@@ -22,7 +22,9 @@ Best for situations where you only have a few Homebridge Dummy accessories and H
 
 3) Click on the icon to configure the Homebridge Dummy plugin in the Homebridge UI
 4) When asked if you are upgrading from a prior version, click "Yes", then click the button to migrate accessories "Automatically"
-5) Restart Homebridge for changes to take effect
+<img width="712" height="197" alt="image" src="https://github.com/user-attachments/assets/b6763753-48cd-4cd6-8bcf-6c0a3a4c31de" />
+
+5) Restart Homebridge, and your accessories will be migrated
 
 Important Notes:
 * ⚠️ If you are using child bridges with v0.9, you may need to restart Homebridge _twice_ for migrated accessories to show up correctly
