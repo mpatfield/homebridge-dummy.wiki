@@ -53,6 +53,7 @@ If you have a lot of Homebridge Dummy accessories or HomeKit scenes/automations,
 <img width="683" height="175" alt="image" src="https://github.com/user-attachments/assets/d6898491-91c9-4628-ad42-e958eacc37dc" />
 
 9) Either choose "No" when asked if you are updating from a prior version, or "Manually" when asked how you'd like to migrate — DO NOT choose "Automatically"
+<img width="712" height="197" alt="image" src="https://github.com/user-attachments/assets/2b2cf972-e81c-4d68-9be7-cd8472914f94" />
 
 You are now free to create new accessories as you want in the new Homebridge Dummy and remove them from Homebridge Dummy Legacy as they are replaced. Once you have removed all accessories from Homebridge Dummy Legacy, you may safely uninstall that plugin.
 
