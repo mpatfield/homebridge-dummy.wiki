@@ -61,7 +61,7 @@ If you have a lot of Homebridge Dummy accessories or HomeKit scenes/automations,
 
 You are now free to create new accessories as you want in the new Homebridge Dummy and remove them from Homebridge Dummy Legacy as they are replaced. Once you have removed all accessories from Homebridge Dummy Legacy, you may safely uninstall that plugin.
 
-⚠️ Please let me know if this flow works for you by dropping a note in the [Discord](https://discord.com/channels/432663330281226270/1406798847279366214) channel so I can remove the "Experimental" tag.
+⚠️ Please let me know if this flow works for you by dropping a note in the [Discord](https://discord.com/channels/432663330281226270/1406798847279366214) channel so I can remove the "experimental" verbage.
 
 ## Problems? Questions?
 
