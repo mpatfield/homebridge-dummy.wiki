@@ -29,11 +29,9 @@ Important Notes:
 
 ## WORK IN PROGRESS, DO NOT TRY THIS YET Migrating Gradually
 
-### ‼️ EXPERIMENTAL ‼️
-
 If you have a lot of Homebridge Dummy accessories or HomeKit scenes/automations, this method will let you keep everything working by running the old version (Homebridge Dummy Legacy v0.9.2) and the new version (Homebridge Dummy v1.0+) in parallel. That way, you can take advantage of the new features available without disrupting your current setup, and take your time migrating accessories one at a time.
 
-1) Backup your instance of Homebridge! This is highly recommended in case the following steps don't work and you need to revert everything
+1) Backup your instance of Homebridge! This process is a bit experimental, so backing up is recommended in case it doesn't work out
 2) Disable Homebridge Dummy through your config UI by clicking the "pause" icon — you do not need to restart Homebridge after disabling
 3) Install Homebridge Dummy Legacy v0.9.2 — search for "homebridge-dummy-legacy" in the config UI
 4) Restart Homebridge
