@@ -27,7 +27,7 @@ Important Notes:
 * You may safely ignore any "No plugin was found…" errors you see in the Homebridge logs — these should go away after a few Homebridge restarts
 * The first thing the migration flow does is create a backup called `config.json.bak` in your Homebridge directory — if all else fails, you can replace your `config.json` with the backup and downgrade to Homebridge Dummy v0.9 to restore your previous accessories
 
-## WORK IN PROGRESS, DO NOT TRY THIS YET Migrating Gradually
+## Migrating Gradually
 
 If you have a lot of Homebridge Dummy accessories or HomeKit scenes/automations, this method will let you keep everything working by running the old version (Homebridge Dummy Legacy v0.9.2) and the new version (Homebridge Dummy v1.0+) in parallel. That way, you can take advantage of the new features available without disrupting your current setup, and take your time migrating accessories one at a time.
 
