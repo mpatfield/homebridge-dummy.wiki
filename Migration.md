@@ -35,7 +35,7 @@ Important Notes:
 
 If you have a lot of Homebridge Dummy accessories or HomeKit scenes/automations, this method will let you keep everything working by running the old version (Homebridge Dummy "Legacy") and the new version (Homebridge Dummy v1.5+) in parallel. That way, you can take advantage of the new features available without disrupting your current setup, and take your time migrating accessories one at a time.
 
-1) Backup your instance of Homebridge! This process is a bit experimental, so backing up is recommended in case it doesn't work out
+1) Backup your instance of Homebridge! I haven't seen any issues, but backing up is still recommended in case it doesn't work out
 2) Make sure that "-K" is enabled settings, and restart Homebridge if you changed the setting
 <img width="80%" alt="image" src="https://github.com/user-attachments/assets/22779919-4b44-428a-b7ac-da49056801d3" />
 
@@ -63,8 +63,6 @@ If you have a lot of Homebridge Dummy accessories or HomeKit scenes/automations,
 <img width="80%" src="https://github.com/user-attachments/assets/2b2cf972-e81c-4d68-9be7-cd8472914f94" />
 
 You are now free to create new accessories as you want in the new Homebridge Dummy and remove them from Homebridge Dummy Legacy as they are replaced. Once you have removed all accessories from Homebridge Dummy Legacy, you may safely uninstall that plugin.
-
-⚠️ Please let me know if this flow works for you by dropping a note in the [Discord](https://discord.com/channels/432663330281226270/1406798847279366214) channel so I can remove the "experimental" verbage.
 
 ## Problems? Questions?
 
