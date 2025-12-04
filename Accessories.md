@@ -18,5 +18,6 @@ Valid values for `type` are:
 - `Outlet`
 - `Switch`
 - `Thermostat`
+- `Valve`
 - `Window`
 - `WindowCovering`
