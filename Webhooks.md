@@ -69,5 +69,5 @@ Here is an example of the JSON needed to set the brightness of a lightbulb:
 Here's how you would call it from the command line:
 
 ```
-curl -X POST http://localhost:63743/ -H "Content-Type: application/json" -d '{"id": "ACCESSORY_ID", "set": "Brightness", "value": 42 }
+curl -X POST http://localhost:63743/ -H "Content-Type: application/json" -d '{"id": "ACCESSORY_ID", "set": "Brightness", "value": 42 }'
 ```
