@@ -65,6 +65,7 @@ Using the Homebridge Config UI is the easiest way to set up this plugin. However
             "minimumTemperature": "number",
             "maximumTemperature": "number",
             "valveType": "string",
+            "commandHumidity": "string",
             "commandOn": "string",
             "commandOff": "string",
             "commandLock": "string",
