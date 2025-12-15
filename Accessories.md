@@ -13,10 +13,12 @@ If using the config UI, `id` will be auto-generated, so you don't need to define
 Valid values for `type` are:
 - `Door`
 - `GarageDoorOpener`
+- `HumiditySensor`
 - `Lightbulb`
 - `LockMechanism`
 - `Outlet`
 - `Switch`
+- `TemperatureSensor`
 - `Thermostat`
 - `Valve`
 - `Window`
