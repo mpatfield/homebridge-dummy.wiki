@@ -10,4 +10,5 @@ In JSON, this is achieved via the following fields:
 | commandUnlock | LockMechanism | When mechanism is unlocked |
 | commandOpen | Door / GarageDoorOpener / Window / WindowCovering | When accessory is opened |
 | commandClose | Door / GarageDoorOpener / Window / WindowCovering | When accessory is closed |
-| commandTemperature | Thermostat | When temperature is changed |
+| commandHumidity | HumiditySensor | When humidity changes |
+| commandTemperature | TemperatureSensor / Thermostat | When temperature changes |
