@@ -1,4 +1,4 @@
-You can attach a sensor to any accessory. This can be useful for triggering HomeKit notifications in the Home app. Some sensor types, like `LeakSensor` will even ignore Do Not Disturb on your phone, so you are always notified.
+You can attach these sensors to any accessory. This can be useful for triggering HomeKit notifications in the Home app. Some sensor types, like `LeakSensor`, will ignore _Do Not Disturb_ on your phone, so you are always notified.
 
 In JSON, this is achieved via the `sensor` object.
 
