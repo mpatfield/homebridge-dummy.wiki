@@ -7,6 +7,8 @@ Accessory states can be accessed within commands via environment variables which
 `CHARACTERISTIC` will be one of the following depending on the accessory type:
 
 - `Brightness`
+- `CurrentRelativeHumidity`
+- `CurrentTemperature`
 - `LockTargetState`
 - `On`
 - `TargetHeatingCoolingState`
