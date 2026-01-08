@@ -11,7 +11,7 @@ Here are some additional options available:
 | defaultPosition | Door / GarageDoorOpener /<br>Window / WindowCovering | 'open' / 'closed' |
 | temperatureUnits | Thermostat | 'C' / 'F' |
 | defaultThermostatState | Thermostat | 'auto' / 'cool' / 'heat' / 'off' |
-| validThermostatStates | Thermostat | Array of selectable states/modes — 'auto' / 'cool' / 'heat' / 'off' |
+| validStates | Thermostat | Array of selectable states/modes — 'auto' / 'cool' / 'heat' / 'off' |
 | minimumTemperature | Thermostat | Value in `temperatureUnits` |
 | maximumTemperature | Thermostat | Value in `temperatureUnits` |
 | defaultTemperature | Thermostat | Temperature between min/max in the right `temperatureUnits` |
