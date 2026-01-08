@@ -14,6 +14,7 @@ Valid values for `type` are:
 - `Door`
 - `GarageDoorOpener`
 - `HumiditySensor`
+- `HumidifierDehumidifier`
 - `Lightbulb`
 - `LockMechanism`
 - `Outlet`
