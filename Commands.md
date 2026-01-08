@@ -4,8 +4,8 @@ In JSON, this is achieved via the following fields:
 
 | Field | Accessory Type | Description |
 | ------| -------------- | ----------- |
-| commandOn | Lightbulb / Outlet / Switch / Thermostat / Valve | When accessory turns on |
-| commandOff | Lightbulb / Outlet / Switch / Thermostat / Valve | When accessory turns off |
+| commandOn | HumidifierDehumidifier / Lightbulb / Outlet / Switch / Thermostat / Valve | When accessory turns on |
+| commandOff | HumidifierDehumidifier / Lightbulb / Outlet / Switch / Thermostat / Valve | When accessory turns off |
 | commandLock | LockMechanism | When mechanism is locked |
 | commandUnlock | LockMechanism | When mechanism is unlocked |
 | commandOpen | Door / GarageDoorOpener / Window / WindowCovering | When accessory is opened |
