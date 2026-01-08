@@ -14,4 +14,5 @@ Here are some additional options available:
 | minimumTemperature | Thermostat | Value in `temperatureUnits` |
 | maximumTemperature | Thermostat | Value in `temperatureUnits` |
 | defaultTemperature | Thermostat | Temperature between min/max in the right `temperatureUnits` |
+| validStates | Thermostat | Array of selectable states/modes — 'auto' / 'cool' / 'heat' / 'off' |
 | valveType | Valve | 'generic' / 'faucet' / 'irrigation' / 'shower' |
