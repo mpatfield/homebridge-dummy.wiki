@@ -4,7 +4,7 @@ Here are some additional options available:
 | ----- | -------------- | ----------- |
 | resetOnRestart | All | If true, accessory will return to default state when Homebridge restarts |
 | disableLogging | All | If true, state changes will not be logged |
-| defaultState | Lightbulb / Outlet / Switch | 'on' / 'off' |
+| defaultState | HumidifierDehumidifier / Lightbulb / Outlet / Switch / Valve | 'on' / 'off' |
 | defaultBrightness | Lightbulb | If set, the lightbulb will have additional dimmer settings with this default brightness percentage |
 | fadeOut | Lightbulb | Transition smoothly instead of abruptly from on to off. Useful for creating a "countdown".<br>Requires `defaultBrightness` and `autoReset` to be defined. |
 | defaultLockState | LockMechanism | 'locked' / 'unlocked' |
@@ -15,4 +15,5 @@ Here are some additional options available:
 | minimumTemperature | Thermostat | Value in `temperatureUnits` |
 | maximumTemperature | Thermostat | Value in `temperatureUnits` |
 | defaultTemperature | Thermostat | Temperature between min/max in the right `temperatureUnits` |
+| humidifierType | HumidifierDehumidifier | 'humidifier' / 'dehumidifier' |
 | valveType | Valve | 'generic' / 'faucet' / 'irrigation' / 'shower' |
