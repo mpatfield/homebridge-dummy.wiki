@@ -1,4 +1,16 @@
-WIP
+This feature lets you receive custom push notifications when specific Dummy switches are turned on or off.
+
+<img width="400" src="https://github.com/user-attachments/assets/79d54682-82fe-4727-80dd-1e96481c42a6" />
+
+---
+
+To get started, [install the Notify! app](https://apps.apple.com/us/app/notify-web-script-notifier/id6748288936) on your mobile device and find your "Device ID" and "Token". You will need these in Homebridge Dummy settings.
+
+<img width="200" src="https://github.com/user-attachments/assets/46642460-fd7b-440d-b545-c88e922004c5" />
+<img width="200" src="https://github.com/user-attachments/assets/b39358a4-8763-4bd1-96a1-aa32192fd074" />
+<img width="200" src="https://github.com/user-attachments/assets/8393532e-b2be-4621-9f4e-805a31bcdd21" />
+<img width="200" src="https://github.com/user-attachments/assets/a7abbfec-7cdf-46c2-bf70-926db8a72557" />
+<img width="200" src="https://github.com/user-attachments/assets/1ee2a487-725a-4553-a32b-ae412cdd5327" />
 
 | Field | Required | Description |
 | ------| -------- | ----------- |
