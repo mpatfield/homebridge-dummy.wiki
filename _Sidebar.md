@@ -8,6 +8,7 @@
 * [Additional Options](https://github.com/mpatfield/homebridge-dummy/wiki/Additional-Options)
 * [Schedule](https://github.com/mpatfield/homebridge-dummy/wiki/Schedule)
 * [Auto-Reset](https://github.com/mpatfield/homebridge-dummy/wiki/Auto%E2%80%90Reset)
+* [Push Notifications](https://github.com/mpatfield/homebridge-dummy/wiki/Push-Notification)
 * [Commands](https://github.com/mpatfield/homebridge-dummy/wiki/Commands)
 * [Sensors](https://github.com/mpatfield/homebridge-dummy/wiki/Sensors)
 * [Webhooks](https://github.com/mpatfield/homebridge-dummy/wiki/Webhooks)
