@@ -75,7 +75,8 @@ Using the Homebridge Config UI is the easiest way to set up this plugin. However
             "commandTemperature": "string",
             "enableWebook": "boolean",
             "resetOnRestart": "boolean",
-            "disableLogging": "boolean"
+            "disableLogging": "boolean",
+            "enableHistory": "boolean",
         }
         …
     ],
