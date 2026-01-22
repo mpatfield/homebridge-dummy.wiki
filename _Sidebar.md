@@ -14,4 +14,5 @@
 * [Webhooks](https://github.com/mpatfield/homebridge-dummy/wiki/Webhooks)
 * [Trigger Conditions](https://github.com/mpatfield/homebridge-dummy/wiki/Trigger-Conditions)
 * [Limiter](https://github.com/mpatfield/homebridge-dummy/wiki/Limiter)
+* [Eve App Support](https://github.com/mpatfield/homebridge-dummy/wiki/Eve-App-Support)
 * [Environment Variables](https://github.com/mpatfield/homebridge-dummy/wiki/Environment-Variables)
