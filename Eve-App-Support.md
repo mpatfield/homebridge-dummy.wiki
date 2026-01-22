@@ -1,1 +1,8 @@
-WIP
+If you use [Eve](https://apps.apple.com/us/app/eve-for-matter-homekit/id917695792), then there are some additional features available:
+- Opened/closed history, and times opened count with option to reset for `ContactSensor`
+- `MotionSensor` history
+- Temperature history for `TemperatureSensor` and `Thermostat`
+- Humidity history for `HumiditySensor` and `Thermostat`
+- On/off history for `Lightbulb`, `Outlet`, and `Switch`
+
+To enable history, choose the `Enable History` option in the config UI.
