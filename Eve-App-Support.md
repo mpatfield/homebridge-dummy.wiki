@@ -1,5 +1,5 @@
 If you use [Eve](https://apps.apple.com/us/app/eve-for-matter-homekit/id917695792), then there are some additional features available:
-- Opened/closed history, and times opened count with option to reset for `ContactSensor`
+- Opened/closed history, and times opened count with option to reset for `ContactSensor`, `Door`, `GarageDoor`, `Window`, and `WindowCovering`
 - `MotionSensor` history
 - Temperature history for `TemperatureSensor` and `Thermostat`
 - Humidity history for `HumiditySensor` and `Thermostat`
