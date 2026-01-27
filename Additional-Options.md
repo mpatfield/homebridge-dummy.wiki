@@ -9,6 +9,7 @@ Here are some additional options available:
 | fadeOut | Lightbulb | Transition smoothly instead of abruptly from on to off. Useful for creating a "countdown".<br>Requires `defaultBrightness` and `autoReset` to be defined. |
 | defaultLockState | LockMechanism | 'locked' / 'unlocked' |
 | defaultPosition | Door / GarageDoorOpener /<br>Window / WindowCovering | 'open' / 'closed' |
+| simulateOpenClose | Door / GarageDoorOpener /<br>Window / WindowCovering | When true, opening/closing will be animated instead of immediate |
 | temperatureUnits | Thermostat | 'C' / 'F' |
 | defaultThermostatState | Thermostat | 'auto' / 'cool' / 'heat' / 'off' |
 | validStates | Thermostat | Array of selectable states/modes — 'auto' / 'cool' / 'heat' / 'off' |
