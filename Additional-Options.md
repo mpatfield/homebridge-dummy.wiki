@@ -1,20 +1,61 @@
-Here are some additional options available:
+### All Accessories
 
-| Field | Accessory Type | Description |
-| ----- | -------------- | ----------- |
-| resetOnRestart | All | If true, accessory will return to default state when Homebridge restarts |
-| disableLogging | All | If true, state changes will not be logged |
-| defaultState | HumidifierDehumidifier / Lightbulb / Outlet / Switch / Valve | 'on' / 'off' |
-| defaultBrightness | Lightbulb | If set, the lightbulb will have additional dimmer settings with this default brightness percentage |
-| fadeOut | Lightbulb | Transition smoothly instead of abruptly from on to off. Useful for creating a "countdown".<br>Requires `defaultBrightness` and `autoReset` to be defined. |
-| defaultLockState | LockMechanism | 'locked' / 'unlocked' |
-| defaultPosition | Door / GarageDoorOpener /<br>Window / WindowCovering | 'open' / 'closed' |
-| simulateOpenClose | Door / GarageDoorOpener /<br>Window / WindowCovering | When true, opening/closing will be animated instead of immediate |
-| temperatureUnits | Thermostat | 'C' / 'F' |
-| defaultThermostatState | Thermostat | 'auto' / 'cool' / 'heat' / 'off' |
-| validStates | Thermostat | Array of selectable states/modes — 'auto' / 'cool' / 'heat' / 'off' |
-| minimumTemperature | Thermostat | Value in `temperatureUnits` |
-| maximumTemperature | Thermostat | Value in `temperatureUnits` |
-| defaultTemperature | Thermostat | Temperature between min/max in the right `temperatureUnits` |
-| humidifierType | HumidifierDehumidifier | 'humidifier' / 'dehumidifier' |
-| valveType | Valve | 'generic' / 'faucet' / 'irrigation' / 'shower' |
+| Field | Description |
+| ----- | ----------- |
+| resetOnRestart | If true, accessory will return to default state when Homebridge restarts |
+| disableLogging | If true, state changes will not be logged |
+
+
+### Door / GarageDoorOpener / Window / WindowCovering
+
+| Field | Description |
+| ----- | ----------- |
+| defaultPosition | 'open' / 'closed' |
+| simulation | TODO opening/closing will be animated instead of immediate 
+
+
+### HumidifierDehumidifier
+
+| Field | Description |
+| ----- | ----------- |
+| humidifierType | 'humidifier' / 'dehumidifier' |
+
+
+### HumidifierDehumidifier / Lightbulb / Outlet / Switch / Valve
+
+| Field | Description |
+| ----- | ----------- |
+| defaultState | 'on' / 'off' |
+
+
+### Lightbulb
+
+| Field | Description |
+| ----- | ----------- |
+| defaultBrightness | If set, the lightbulb will have additional dimmer settings with this default brightness percentage |
+| fadeOut | Transition smoothly instead of abruptly from on to off. Useful for creating a "countdown".<br>Requires `defaultBrightness` and `autoReset` to be defined. |
+
+
+### LockMechanism
+
+| Field | Description |
+| ----- | ----------- |
+| defaultLockState | 'locked' / 'unlocked' |
+
+
+### Thermostat
+
+| Field | Description |
+| ----- | ----------- |
+| temperatureUnits | 'C' / 'F' |
+| defaultThermostatState | 'auto' / 'cool' / 'heat' / 'off' |
+| validStates | Array of selectable states/modes — 'auto' / 'cool' / 'heat' / 'off' |
+| minimumTemperature | Value in `temperatureUnits` |
+| maximumTemperature | Value in `temperatureUnits` |
+| defaultTemperature | Temperature between min/max in the right `temperatureUnits` |
+
+
+### Valve
+| Field | Description |
+| ----- | ----------- |
+| valveType | 'generic' / 'faucet' / 'irrigation' / 'shower' |
