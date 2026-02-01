@@ -11,7 +11,9 @@
 | Field | Description |
 | ----- | ----------- |
 | defaultPosition | 'open' / 'closed' |
-| simulation | TODO opening/closing will be animated instead of immediate 
+| simulation.enabled | If true, opening/closing will be animated instead of immediate 
+| simulation.time | Optional raw time for simulation (default = 15) |
+| simulation.units | Optional time units for simulation (default = `SECONDS`) |
 
 
 ### HumidifierDehumidifier
