@@ -17,6 +17,7 @@ Here are the possible characteristics for `get` or `set`/`sync` and their respec
 | CurrentTemperature | TemperatureSensor / Thermostat | number between -270°C (50°C for Thermostat) and 100°C |
 | LockTargetState | LockMechanism | 0 (UNSECURED) or 1 (SECURED) |
 | On | HumidifierDehumidifier / Lightbulb / Outlet / Switch / Valve | true or false |
+| ProgrammableSwitchEvent | StatelessProgrammableSwitch | 0 (SINGLE_PRESS), 1 (DOUBLE_PRESS), 2 (LONG_PRESS) |
 | TargetHeatingCoolingState | Thermostat | 0 (OFF), 1 (HEAT), 2 (COOL), 3 (AUTO) |
 | TargetPosition | Door / GarageDoorOpener / Window / WindowCovering | number between 0-100 |
 | TargetRelativeHumidity | HumidifierDehumidifier | number between 0-100 |
