@@ -18,6 +18,7 @@ Valid values for `type` are:
 - `Lightbulb`
 - `LockMechanism`
 - `Outlet`
+- `StatelessProgrammableSwitch`
 - `Switch`
 - `TemperatureSensor`
 - `Thermostat`
