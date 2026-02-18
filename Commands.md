@@ -4,7 +4,7 @@ In JSON, this is achieved via the following fields:
 
 | Field | Accessory Type | Description |
 | ------| -------------- | ----------- |
-| commandOn | HumidifierDehumidifier / Lightbulb / Outlet / Switch / Thermostat / Valve | When accessory turns on |
+| commandOn | HumidifierDehumidifier / Lightbulb / Outlet / StatelessProgrammableSwitch / Switch / Thermostat / Valve | When accessory turns on |
 | commandOff | HumidifierDehumidifier / Lightbulb / Outlet / Switch / Thermostat / Valve | When accessory turns off |
 | commandLock | LockMechanism | When mechanism is locked |
 | commandUnlock | LockMechanism | When mechanism is unlocked |
