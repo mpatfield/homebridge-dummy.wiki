@@ -2,7 +2,16 @@
 
 You can enable webhooks on an accessory by choosing `Enable Webhooks` in the config UI or setting `enableWebook` to `true` in the JSON config.
 
-If at least one accessory has webhooks enabled, then Homebridge Dummy will start a webhook server on startup. The default port is `63743`, e.g., `http://localhost:63743/`. To change the port, add `webhookPort` to the top-level Homebridge Dummy config.
+If at least one accessory has webhooks enabled, then Homebridge Dummy will start a webhook server on startup. The default port is `63743`, e.g., `http://localhost:63743/`. To change the port or enable TLS, add a `webhookConfig` to the top-level Homebridge Dummy config.
+
+```json
+"webhookConfig": {
+  "port": "number",
+  "keyPath": "string",
+  "certPath": "string",
+  "passphrase": "string"
+}
+```
 
 Incoming requests must include the `id` of the accessory. The accessory `id` can be found in the plugin JSON config.
 
