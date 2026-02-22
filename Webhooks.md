@@ -33,8 +33,9 @@ Here are the possible characteristics for `get` or `set`/`sync` and their respec
 | LockTargetState | LockMechanism | 0 (UNSECURED) or 1 (SECURED) |
 | On | HumidifierDehumidifier / Lightbulb / Outlet / Switch / Valve | true or false |
 | ProgrammableSwitchEvent | StatelessProgrammableSwitch | 0 (SINGLE_PRESS), 1 (DOUBLE_PRESS), 2 (LONG_PRESS) |
+| TargetDoorState | GarageDoorOpener | 0 (OPEN), 2 (CLOSED) |
 | TargetHeatingCoolingState | Thermostat | 0 (OFF), 1 (HEAT), 2 (COOL), 3 (AUTO) |
-| TargetPosition | Door / GarageDoorOpener / Window / WindowCovering | number between 0-100 |
+| TargetPosition | Door / Window / WindowCovering | number between 0-100 |
 | TargetRelativeHumidity | HumidifierDehumidifier | number between 0-100 |
 | TargetTemperature | Thermostat  | number between 10°C and 38°C (or custom set [min/max values](https://github.com/mpatfield/homebridge-dummy/wiki/Additional-Settings)) |
 
