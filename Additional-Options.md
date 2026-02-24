@@ -34,7 +34,7 @@
 
 | Field | Description |
 | ----- | ----------- |
-| defaultBrightness | If set, the lightbulb will have additional dimmer settings with this default brightness percentage |
+| isDimmer | Set to true to enable brightness control |
 | fadeOut | Transition smoothly instead of abruptly from on to off. Useful for creating a "countdown".<br>Requires `defaultBrightness` and `autoReset` to be defined. |
 
 
