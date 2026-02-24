@@ -35,8 +35,9 @@
 | Field | Description |
 | ----- | ----------- |
 | isDimmer | Set to true to enable brightness control |
-| fadeOut | Transition smoothly instead of abruptly from on to off. Useful for creating a "countdown".<br>Requires `defaultBrightness` and `autoReset` to be defined. |
-
+| fadeOut.type | FIXED — always takes the same amount of time to fade, regardless of brightness<br/>INCREMENTAL - each 1% takes the amount of time defined |
+| fadeOut.time | Raw time for fade out |
+| fadeOut.units | Time units for fade out (MILLISECONDS / SECONDS / MINUTES / HOURS) |
 
 ### LockMechanism
 
