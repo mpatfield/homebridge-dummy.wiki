@@ -1,5 +1,5 @@
 * [Home](https://github.com/mpatfield/homebridge-dummy/wiki)
-* [v0.9 to v1.0+ Migration](https://github.com/mpatfield/homebridge-dummy/wiki/Migration)
+* [Migrating from v0.9](https://github.com/mpatfield/homebridge-dummy/wiki/Migration)
 * [Accessories](https://github.com/mpatfield/homebridge-dummy/wiki/Accessories)
 * [Use Cases](https://github.com/mpatfield/homebridge-dummy/wiki/Use-Cases)
 * [Schedule](https://github.com/mpatfield/homebridge-dummy/wiki/Schedule)
