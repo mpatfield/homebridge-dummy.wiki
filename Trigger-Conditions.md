@@ -7,23 +7,25 @@ There are two logical operators to trigger the target accessory when all (`AND`)
 
 ### Accessory Triggers
 
-You can trigger an accessory when one more more other Homebridge Dummy accessories change state using the `ACCESSORY` operand type. Accessories will immediately return to their default setting as soon as the conditions are no longer satisfied unless an accessory also has `autoReset` defined.
+You can trigger an accessory when one or more other Homebridge Dummy accessories change state using the `ACCESSORY` operand type.
 
-Note that due to limitations of HomeKit and Homebridge, it is only possible to check the states of other Homebridge Dummy accessories. One workaround for non-Dummy accessories is to set up duplicate accessories in Homebridge Dummy and use Automation to mirror the states. For example, if I have a physical door lock I want to "watch", then I can setup a `LockMechanism` accessory in Homebridge Dummy and create two automations to change the state of my dummy lock whenever the physical door lock is unlocked or locked.
+If `autoReset` is defined, the accessory will stay in its triggered state until the `autoReset` occurs. If `autoReset` is not defined, then the accessory will immediately return to its default setting as soon as the conditions are no longer satisfied.
+
+Note that due to limitations of HomeKit and Homebridge, it is only possible to check the states of other Homebridge Dummy accessories. One workaround for non-Dummy accessories is to set up duplicate accessories in Homebridge Dummy and use Automation to mirror the states. For example, if I have a physical door lock I want to "watch", then I can set up a `LockMechanism` accessory in Homebridge Dummy and create two automations to change the state of my dummy lock whenever the physical door lock is unlocked or locked.
 
 - `type` - `ACCESSORY`
 - `accessoryId` - The id of the accessory to watch for state changes
-- `accessoryState` - The desired accessory state to make this condition true, e.g. "on", "off", "open", "closed", "locked", "unlocked"
+- `accessoryState` - The desired accessory state to make this condition true, e.g., "on", "off", "open", "closed", "locked", "unlocked"
 
 ### Log Watcher
 
-Another workaround to the above limitation is to use the `LOG` operand type which will watch the Homebridge log for the specified string or regex.
+Another workaround to the above limitation is to use the `LOG` operand type, which will watch the Homebridge log for the specified string or regex.
 
 `LOG` based conditions are stateless triggers. If it is the only condition or the conditions `operator` is `OR`, then it will fire immediately. If there are other `AND` conditions, then it will not fire unless all other conditions are satisfied.
 
-For example, if I have `LOG` condition "A" and `ACCESSORY` condition "B" for when "B" is turned "On", then if "B" is "Off"" and the pattern is found in the log, "A" will not trigger.
+For example, if I have a `LOG` condition "A" and an `ACCESSORY` condition "B" for when "B" is turned "On", then if "B" is "Off" and the pattern is found in the log, "A" will not trigger.
 
-Note that `LOG` triggers are not instantenous and may take several seconds to fire.
+Note that `LOG` triggers are not instantaneous and may take several seconds to fire.
 
 - `type` - `LOG`
 - `pattern` - a literal string or regex to watch for
@@ -36,7 +38,7 @@ There is also a `PING` operand type that allows you to set the state based on th
 - `pingHost` - the host to ping, e.g. `192.168.0.1` or `example.com` or `aa:11:bb:22:cc:33`
 - `pingAvailability` - Indicates whether being `AVAILABLE` or `NOT_AVAILABLE` satisfies the condition
 - `pingInterval` - The raw interval to check the reachability of the above host (default 60 seconds)
-- `pingUnits` - The units to use for interval above
+- `pingUnits` - The units to use for the interval above
 
 This can be particularly useful for triggering events based on joining or leaving your local network.
 
@@ -74,4 +76,4 @@ The above example will check every 15 seconds to see if your device is on your n
 
 To trigger an event soon after you leave the network, create a duplicate accessory with `"pingAvailability": "NOT_AVAILABLE"`.
 
-Note that while MAC Addresses are supported, it is a much more network intensive operation. It is preferred to use a fixed IP address where possible for best performance.
+Note that while MAC Addresses are supported, it is a much more network-intensive operation. It is preferred to use a fixed IP address where possible for best performance.
