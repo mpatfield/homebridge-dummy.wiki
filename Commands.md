@@ -12,8 +12,8 @@ In JSON, this is achieved via the following fields:
 | commandClose | Door / GarageDoorOpener / Window / WindowCovering | When accessory is closed |
 | commandHumidity | HumiditySensor | When humidity changes |
 | commandTemperature | TemperatureSensor / Thermostat | When temperature changes |
-| commandSync | All | See details below |
-| syncSchedule | All | See details below |
+| commandSync | All | See [below](#sync-command-and-sync-schedule) |
+| syncSchedule | All | See [below](#sync-command-and-sync-schedule) |
 
 ## Sync Command and Sync Schedule
 
