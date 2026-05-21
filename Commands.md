@@ -15,6 +15,6 @@ In JSON, this is achieved via the following fields:
 | commandSync | All | See [below](#sync-command-and-sync-schedule) |
 | syncSchedule | All | See [below](#sync-command-and-sync-schedule) |
 
-## Sync Command and Sync Schedule
+## Sync Command and Schedule
 
 WIP
