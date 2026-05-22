@@ -1,4 +1,4 @@
-You can set up an accessory to execute an arbitrary shell command (e.g. curl) whenever the accessory changes state.
+You can set up an accessory to execute an arbitrary shell command (e.g., curl) whenever the accessory changes state.
 
 In JSON, this is achieved via the following fields:
 
@@ -27,11 +27,13 @@ You can set up a command defined in `commandSync` to run periodically to ensure 
 { "On": true }
 ```
 
-You can sync multiple values at once. For example, to synchronize the state and brightness of a `Lightbulb` the value would be:
+You can sync multiple values at once. For example, to synchronize the state and brightness of a `Lightbulb,` the value would be:
 
 ```json
 { "On": false, "Brightness": 42 }
 ```
+
+`syncSchedule` has the format defined [here](https://github.com/mpatfield/homebridge-dummy/wiki/Schedule). You can, for example, schedule sync at set intervals like every 15 minutes, via cron like @hourly or @daily, at specific times of day like sunrise and sunset, and more.
 
 Here is the full list of available commands that can be synchronized:
 
@@ -47,5 +49,3 @@ Here is the full list of available commands that can be synchronized:
 | TargetPosition | Door / Window / WindowCovering | number between 0-100 |
 | TargetRelativeHumidity | HumidifierDehumidifier | number between 0-100 |
 | TargetTemperature | Thermostat  | number between 10°C and 38°C (or custom set [min/max values](https://github.com/mpatfield/homebridge-dummy/wiki/Additional-Settings)) |
-
-`syncSchedule` has the format defined [here](https://github.com/mpatfield/homebridge-dummy/wiki/Schedule). You can, for example, schedule sync on a set interval like every 15 minutes, on a cron like @hourly or @daily, certain times of day like sunrise and sunset, and more.
