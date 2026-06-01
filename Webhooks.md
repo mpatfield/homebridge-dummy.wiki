@@ -29,6 +29,7 @@ Here are the possible characteristics for `get` or `set`/`sync` and their respec
 | -------------- | -------------- | ------------ |
 | Brightness | Lightbulb | number between 0-100 |
 | CurrentRelativeHumidity | HumidifierDehumidifier / HumiditySensor | number between 0-100 |
+| CurrentHeatingCoolingState | Thermostat | 0 (OFF), 1 (HEAT), 2 (COOL) |
 | CurrentTemperature | TemperatureSensor / Thermostat | number between -270°C (50°C for Thermostat) and 100°C |
 | LockTargetState | LockMechanism | 0 (UNSECURED) or 1 (SECURED) |
 | On | HumidifierDehumidifier / Lightbulb / Outlet / Switch / Valve | true or false |
