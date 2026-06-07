@@ -9,6 +9,7 @@
 <h2 align="center"></h2>
 <h3 align="center"><a href=https://github.com/mpatfield/homebridge-dummy/wiki/Accessories>Accessories</a></h3>
 <h3 align="center"><a href=https://github.com/mpatfield/homebridge-dummy/wiki/Use-Cases>Use Cases</a></h3>
+<h3 align="center"><a href=https://github.com/mpatfield/homebridge-dummy/wiki/Matter>Matter Support</a></h3>
 <h3 align="center"><a href=https://github.com/mpatfield/homebridge-dummy/wiki/Schedule>Schedule</a></h3>
 <h3 align="center"><a href=https://github.com/mpatfield/homebridge-dummy/wiki/Auto%E2%80%90Reset>Auto-Reset</a></h3>
 <h3 align="center"><a href=https://github.com/mpatfield/homebridge-dummy/wiki/Push-Notification>Push Notifications</a></h3>
