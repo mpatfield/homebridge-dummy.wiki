@@ -2,6 +2,7 @@
 * [Migrating from v0.9](https://github.com/mpatfield/homebridge-dummy/wiki/Migration)
 * [Accessories](https://github.com/mpatfield/homebridge-dummy/wiki/Accessories)
 * [Use Cases](https://github.com/mpatfield/homebridge-dummy/wiki/Use-Cases)
+* [Matter Support](https://github.com/mpatfield/homebridge-dummy/wiki/Matter-Support)
 * [Schedule](https://github.com/mpatfield/homebridge-dummy/wiki/Schedule)
 * [Auto-Reset](https://github.com/mpatfield/homebridge-dummy/wiki/Auto%E2%80%90Reset)
 * [Push Notifications](https://github.com/mpatfield/homebridge-dummy/wiki/Push-Notification)
