@@ -2,4 +2,5 @@ Before getting started with Matter on Homebridge Dummy, please be sure you have 
 
 WIP
 
+- Beta feature
 - Enabling on an existing accessory will reset scenes/automations
