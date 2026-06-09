@@ -13,7 +13,7 @@ Here is the list of accessory types that support Matter:
 - `Outlet`
 - `Switch`
 
-I am open to supporting other accessory types, but it is rather time intensive. Please consider whether the currently supported accessory types can support your use case. If not, please leave a comment on [this ticket](https://github.com/mpatfield/homebridge-dummy/issues/407).
+I can support other accessory types, but it's time-intensive. Please consider whether the currently supported accessory types can support your use case. If not, please leave a comment on [this ticket](https://github.com/mpatfield/homebridge-dummy/issues/407).
 
 ### Features
 
