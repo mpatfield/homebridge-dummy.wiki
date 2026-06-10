@@ -20,7 +20,6 @@
 <h3 align="center"><a href=https://github.com/mpatfield/homebridge-dummy/wiki/Sensors>Sensors</a></h3>
 <h3 align="center"><a href=https://github.com/mpatfield/homebridge-dummy/wiki/Groups>Groups</a></h3>
 <h3 align="center"><a href=https://github.com/mpatfield/homebridge-dummy/wiki/Eve-App-Support>Eve App Support</a></h3>
-<h3 align="center"><a href=https://github.com/mpatfield/homebridge-dummy/wiki/JSON-Configuration>JSON Configuration</a></h3>
 <h3 align="center"><a href=https://github.com/mpatfield/homebridge-dummy/wiki/Additional-Options>Additional Options</a></h3>
 <h3 align="center"><a href=https://github.com/mpatfield/homebridge-dummy/wiki/Environment-Variables>Environment Variables</a></h3>
 <h3 align="center"><a href=https://github.com/mpatfield/homebridge-dummy/wiki/HOOBS>HOOBS</a></h3>
