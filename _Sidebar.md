@@ -13,7 +13,6 @@
 * [Sensors](https://github.com/mpatfield/homebridge-dummy/wiki/Sensors)
 * [Groups](https://github.com/mpatfield/homebridge-dummy/wiki/Groups)
 * [Eve App Support](https://github.com/mpatfield/homebridge-dummy/wiki/Eve-App-Support)
-* [JSON Configuration](https://github.com/mpatfield/homebridge-dummy/wiki/JSON-Configuration)
 * [Additional Options](https://github.com/mpatfield/homebridge-dummy/wiki/Additional-Options)
 * [Environment Variables](https://github.com/mpatfield/homebridge-dummy/wiki/Environment-Variables)
 * [HOOBS](https://github.com/mpatfield/homebridge-dummy/wiki/HOOBS)
