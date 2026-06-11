@@ -4,7 +4,7 @@ Before getting started with Matter on Homebridge Dummy, please be sure you have 
 - Matter is still a beta feature in Homebridge, so you may encounter some issues
 - Matter requires Homebridge v2
 - You must `Enable` Matter on the bridge that is running Homebridge Dummy
-- If you enable Matter on an existing Homebridge Dummy accessory, you will have to set up any Scenes or Automations again for that accessory
+- ⚠️ If you enable Matter on an existing Homebridge Dummy accessory, you will have to set up any Scenes or Automations again for that accessory
 
 ### Supported Accessories
 
@@ -13,11 +13,11 @@ Here is the list of accessory types that support Matter:
 - `Outlet`
 - `Switch`
 
-I can support other accessory types, but it's time-intensive. Please consider whether the currently supported accessory types can support your use case. If not, please leave a comment on [this ticket](https://github.com/mpatfield/homebridge-dummy/issues/407).
+I can add other accessory types as needed, but it's relatively time-intensive. Please consider whether the currently supported accessory types can support your use case. If not, please leave a comment on [this ticket](https://github.com/mpatfield/homebridge-dummy/issues/407).
 
 ### Features
 
-The following features *should* work with Matter accessories, but not everything has been completely tested:
+The following features *should* all work with Matter accessories, but not everything has been completely tested:
 - [Schedule](https://github.com/mpatfield/homebridge-dummy/wiki/Schedule)
 - [Auto-Reset](https://github.com/mpatfield/homebridge-dummy/wiki/Auto%E2%80%90Reset)
 - [Push Notifications](https://github.com/mpatfield/homebridge-dummy/wiki/Push-Notification)
