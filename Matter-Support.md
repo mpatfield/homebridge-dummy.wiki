@@ -28,4 +28,4 @@ The following features *should* all work with Matter accessories, but not everyt
 
 [Sensors](https://github.com/mpatfield/homebridge-dummy/wiki/Sensors) and [Groups](https://github.com/mpatfield/homebridge-dummy/wiki/Groups) are not currently supported, but could theoretically be added if there is a strong use case.
 
-I believe that [History](https://github.com/mpatfield/homebridge-dummy/wiki/Eve-App-Support) is not possible at this time given that the Eve app uses the HomeKit protocol
+I believe that [History](https://github.com/mpatfield/homebridge-dummy/wiki/Eve-App-Support) is not possible at this time given that the Eve app uses the HomeKit protocol.
