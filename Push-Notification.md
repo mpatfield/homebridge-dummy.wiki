@@ -18,7 +18,7 @@ You will use the "Token" and "Device ID" you collected above in Homebridge Dummy
 ## Pushover
 
 > [!NOTE]
-> We share a limited number of monthly Pushover notifications for all Dummy users, so please don't overuse this!
+> We share a limited number of monthly Pushover notifications across all Dummy users, so please don't overuse this!
 
 [Install](https://apps.apple.com/us/app/pushover-notifications/id506088175) the Pushover Notifications app and create an account.
 
