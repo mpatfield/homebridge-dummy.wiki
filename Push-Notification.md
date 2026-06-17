@@ -1,8 +1,13 @@
-This feature lets you receive custom push notifications when specific Dummy switches are turned on or off.
+This feature lets you receive custom push notifications when specific Dummy switches are enabled or disabled.
+
+There are currently two supported apps: [Pingie Notify!](https://notify.pingie.com/) and [Pushover](https://pushover.net/)
+
+## Pingie Notify!
 
 <img width="400" src="https://github.com/user-attachments/assets/79d54682-82fe-4727-80dd-1e96481c42a6" /><br/>
 
-## Pingie Notify!
+> [!NOTE]
+> This is the recommended option because it's completely free and doesn't require any account creation
 
 [Install](https://apps.apple.com/us/app/notify-web-script-notifier/id6748288936) the Notify! app ([notify.pingie.com](https://notify.pingie.com/)) on your mobile device and find your "Device ID" and "Token".
 <br/><br/>
@@ -17,14 +22,23 @@ You will use the "Token" and "Device ID" you collected above in Homebridge Dummy
 
 ## Pushover
 
+<img width="400" src="https://github.com/user-attachments/assets/9c76be5e-f4db-4a0e-8ea4-67b657131312" /><br/>
+
 > [!NOTE]
-> We share a limited number of monthly Pushover notifications across all Dummy users, so please don't overuse this!
+> Monthly Pushover notification limits are shared across all Dummy users, so please don't overuse this feature!
 
-[Install](https://apps.apple.com/us/app/pushover-notifications/id506088175) the Pushover Notifications app and create an account.
+[Install](https://apps.apple.com/us/app/pushover-notifications/id506088175) the Pushover Notifications app, create an account (or log in), and find your "Pushover User Key".
 
-Copy the "Pushover User Key" from the Settings screen and enter this as the "Token" in the Homebridge Dummy config settings under the `Notification` section.
+<img width="200" src="https://github.com/user-attachments/assets/2b3521b5-ebd0-495e-b3e0-33f04be9de04" />
+<img width="200" src="https://github.com/user-attachments/assets/ef96d1af-d368-4ab1-98f3-9cea8cd58ffd" />
+<img width="200" src="https://github.com/user-attachments/assets/6ef8d0f5-1a19-40d4-b0dd-b646371860a8" />
+<img width="200" src="https://github.com/user-attachments/assets/f04033f7-03b4-416f-bc94-b0a38066ab07" />
+<img width="200" src="https://github.com/user-attachments/assets/6a4aba66-fa7c-49a6-b4af-993ff51c2fd8" />
+<br/><br/>
+You will use the "Pushover User Key" as the "Token" in the Homebridge Dummy config settings inin the `Notification` section.
+<br/><br/>
 
-## Available Fields
+## JSON Configuration 
 
 | Field | API | Required | Description |
 | ----- | --- | -------- | ----------- |
