@@ -43,8 +43,9 @@ You will use the "Pushover User Key" as the "Token" in the Homebridge Dummy conf
 | Field | API | Required | Description |
 | ----- | --- | -------- | ----------- |
 | notification.api | ALL | yes | [`PINGIE_NOTIFY`](https://notify.pingie.com/) or [`PUSHOVER`](https://pushover.net/) |
-| notification.token | ALL | yes | - Pingie Notify: API authentication token from app settings<br/>- Pushover: User Key from app settings |
+| notification.token | ALL | yes | - Pingie Notify: API authentication token from app settings<br/>- Pushover: "User Key" from app settings |
 | notification.id | PINGIE_NOTIFY | yes | Device (e.g., "ABC12345") or Group ID (starts with "GRP", e.g., "GRPFAMILY") |
+| notification.id | PUSHOVER | no | Optionally provide your own API Token |
 | notification.title | ALL | no | Notification title that appears above the text, e.g., "Alert", "Reminder", "System Status" |
 | notification.text | ALL | yes | The main notification message content |
 | notification.groupType | PINGIE_NOTIFY | no | Threading identifier for controlling how notifications are grouped<br/>- "all": Send to all devices in group<br/>- "any": Send to any available device<br/>- Custom string: Groups notifications together (e.g., "security", "doorbell", "alerts") |
