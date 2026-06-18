@@ -2,7 +2,7 @@ Before getting started with Matter on Homebridge Dummy, please be sure you have 
 
 ### Important Notes
 - Matter is still a beta feature in Homebridge, so you may encounter some issues
-- Matter requires Homebridge v2
+- Matter requires Homebridge v2 and Homebridge Dummy v2.0.0 or later
 - You must `Enable` Matter on the bridge that is running Homebridge Dummy
 - ⚠️ If you change a Homebridge Dummy accessory Protocol from `HomeKit` to `Matter` (or vice versa), you will have to set up any Scenes or Automations again for that accessory
 
