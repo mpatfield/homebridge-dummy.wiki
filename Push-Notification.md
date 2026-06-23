@@ -45,7 +45,7 @@ You will use the "Pushover User Key" as the "Token" in the Homebridge Dummy conf
 | notification.api | ALL | yes | [`PINGIE_NOTIFY`](https://notify.pingie.com/) or [`PUSHOVER`](https://pushover.net/) |
 | notification.token | ALL | yes | - Pingie Notify: API authentication token from app settings<br/>- Pushover: "User Key" from app settings |
 | notification.id | PINGIE_NOTIFY<br/>PUSHOVER | yes<br/>no | Device (e.g., "ABC12345") or Group ID (starts with "GRP", e.g., "GRPFAMILY")<br/>Optionally provide your own API Token |
-| notification.title | ALL | no | Notification title that appears above the text, e.g., "Alert", "Reminder", "System Status" |
-| notification.text | ALL | yes | The main notification message content |
+| notification.title<br/>notification.resetTitle | ALL | no | Notification title that appears above the text, e.g., "Alert", "Reminder", "System Status" for when accessory is triggered or reset, respectively |
+| notification.text<br/>notification.resetText | ALL | yes | The main notification message content for when the accessory is triggered or reset, respectively<br/>At least one of `text` or `resetText` must be defined |
 | notification.groupType | PINGIE_NOTIFY | no | Threading identifier for controlling how notifications are grouped<br/>- "all": Send to all devices in group<br/>- "any": Send to any available device<br/>- Custom string: Groups notifications together (e.g., "security", "doorbell", "alerts") |
 | notification.iconURL | PINGIE_NOTIFY | no | URL to custom icon image — must be HTTPS and publicly accessible (recommended 512x512px PNG or JPEG)<br/>Custom icons may be hosted at [notifyicons.pingie.com](https://notifyicons.pingie.com/) |
