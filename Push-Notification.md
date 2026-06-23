@@ -25,7 +25,7 @@ You will use the "Token" and "Device ID" you collected above in Homebridge Dummy
 <img width="400" src="https://github.com/user-attachments/assets/9c76be5e-f4db-4a0e-8ea4-67b657131312" /><br/>
 
 > [!NOTE]
-> Monthly Pushover notification limits are shared across all Dummy users, so please don't overuse this feature!
+> Monthly Pushover notification limits are shared across all Dummy users unless you provide your own App Token. Please consider using your own App Token if you expect many notifications.
 
 [Install](https://apps.apple.com/us/app/pushover-notifications/id506088175) the Pushover Notifications app, create an account (or log in), and find your "Pushover User Key".
 
