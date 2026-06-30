@@ -8,14 +8,14 @@ Before getting started with Matter on Homebridge Dummy, please be sure you have 
 
 ### Supported Accessories
 
-Here is the list of accessory types that support Matter:
+Here is the list of accessory types that currently support Matter:
 - `Lightbulb`
 - `Outlet`
 - `Switch`
 
-I can add other accessory types as needed, but it's relatively time-intensive. Please consider whether the currently supported accessory types can support your use case. If not, please leave a comment on [this ticket](https://github.com/mpatfield/homebridge-dummy/issues/407).
+I can add other accessory types as needed, but it's labor-intensive. Please consider whether the currently supported accessory types can support your use case. If not, please leave a comment on [this ticket](https://github.com/mpatfield/homebridge-dummy/issues/407).
 
-### Features
+### Supported Features
 
 The following features *should* all work with Matter accessories, but not everything has been completely tested:
 - [Schedule](https://github.com/mpatfield/homebridge-dummy/wiki/Schedule)
@@ -26,6 +26,10 @@ The following features *should* all work with Matter accessories, but not everyt
 - [Commands](https://github.com/mpatfield/homebridge-dummy/wiki/Commands)
 - [Webhooks](https://github.com/mpatfield/homebridge-dummy/wiki/Webhooks)
 
-[Sensors](https://github.com/mpatfield/homebridge-dummy/wiki/Sensors) and [Groups](https://github.com/mpatfield/homebridge-dummy/wiki/Groups) are not currently supported, but could theoretically be added if there is a strong use case.
+### Unsupported Features
 
-I believe that [History](https://github.com/mpatfield/homebridge-dummy/wiki/Eve-App-Support) is not possible at this time given that the Eve app uses the HomeKit protocol.
+The following features are currently not supported, but could theoretically be added if there is a strong use case:
+- [Sensors](https://github.com/mpatfield/homebridge-dummy/wiki/Sensors)
+- [Groups](https://github.com/mpatfield/homebridge-dummy/wiki/Groups)
+- [History](https://github.com/mpatfield/homebridge-dummy/wiki/Eve-App-Support)
+    - It's not possible to support History, given that the Eve app uses the HomeKit protocol
