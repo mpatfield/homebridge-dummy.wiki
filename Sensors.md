@@ -1,8 +1,6 @@
-You can attach these sensors to any accessory. This can be useful for triggering HomeKit notifications in the Home app. Some sensor types, like `LeakSensor`, will ignore _Do Not Disturb_ on your phone, so you are always notified.
+Sensors can be useful for triggering HomeKit notifications in the Home app. Some sensor types, like `LeakSensor`, will ignore _Do Not Disturb_ on your phone, so you are always notified.
 
-In JSON, this is achieved via the `sensor` object.
-
-Valid values for `sensor.type` are:
+Valid sensor types are:
 - `CarbonDioxideSensor`
 - `CarbonMonoxideSensor`
 - `ContactSensor`
@@ -10,6 +8,16 @@ Valid values for `sensor.type` are:
 - `MotionSensor`
 - `OccupancySensor`
 - `SmokeSensor`
+
+### Top-Level Accessories
+
+If you select a sensor as the primary accessory type, then the only way to change its value is via [Webhooks](https://github.com/mpatfield/homebridge-dummy/wiki/Webhooks). This can be useful for mirroring the state of some real-world device that can push its state to Homebridge Dummy.
+
+### Attached Sensors
+
+Alternatively, you can attach these sensors to any accessory. For instance, adding a sensor to a `Switch` allows you to trigger it either manually or via HomeKit automations.
+
+In JSON, this is achieved via the `sensor` object.
 
 You can change the sensor's behavior using `sensor.behavior`. There are two available behaviors:
 - `MIRROR` — sensor state will mirror the accessory, so if the accessory is on, then the sensor will be in an active state and vice versa. This is the default behavior.
