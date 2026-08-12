@@ -28,12 +28,19 @@ Here are the possible characteristics for `get` or `set`/`sync` and their respec
 | Characteristic | Accessory Type | Valid Values |
 | -------------- | -------------- | ------------ |
 | Brightness | Lightbulb | number between 0-100 |
+| CarbonDioxideDetected | CarbonDioxideSensor| 1 (ABNORMAL), 0 (NORMAL) |
+| CarbonMonoxideDetected | CarbonMonoxideSensor| 1 (ABNORMAL), 0 (NORMAL) |
+| ContactSensorState | ContactSensor| 1 (NOT_DETECTED/OPEN), 0 (DETECTED/CLOSED) |
 | CurrentRelativeHumidity | HumidifierDehumidifier / HumiditySensor | number between 0-100 |
 | CurrentHeatingCoolingState | Thermostat | 0 (OFF), 1 (HEAT), 2 (COOL) |
 | CurrentTemperature | TemperatureSensor / Thermostat | number between -270°C (50°C for Thermostat) and 100°C |
+| LeakDetected | LeakSensor| 1 (DETECTED), 0 (NOT_DETECTED) |
 | LockTargetState | LockMechanism | 0 (UNSECURED) or 1 (SECURED) |
+| MotionDetected | MotionSensor| true (DETECTED), false (NOT_DETECTED) |
+| OccupancyDetected | OccupancySensor| 1 (DETECTED), 0 (NOT_DETECTED) |
 | On | HumidifierDehumidifier / Lightbulb / Outlet / Switch / Valve | true or false |
 | ProgrammableSwitchEvent | StatelessProgrammableSwitch | 0 (SINGLE_PRESS), 1 (DOUBLE_PRESS), 2 (LONG_PRESS) |
+| SmokeDetected | SmokeSensor| 1 (DETECTED), 0 (NOT_DETECTED) |
 | TargetDoorState | GarageDoorOpener | 0 (OPEN), 2 (CLOSED) |
 | TargetHeatingCoolingState | Thermostat | 0 (OFF), 1 (HEAT), 2 (COOL), 3 (AUTO) |
 | TargetPosition | Door / Window / WindowCovering | number between 0-100 |
