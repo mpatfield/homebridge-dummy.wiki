@@ -11,7 +11,7 @@ Valid sensor types are:
 
 ### Top-Level Accessories
 
-If you select a sensor as the primary accessory type, then the only way to change its value is via [Webhooks](https://github.com/mpatfield/homebridge-dummy/wiki/Webhooks). This can be useful for mirroring the state of some real-world device that can push its state to Homebridge Dummy.
+If you select a sensor as the primary accessory type, then the only way to change its value is via [Schedule](https://github.com/mpatfield/homebridge-dummy/wiki/Schedule) or [Webhooks](https://github.com/mpatfield/homebridge-dummy/wiki/Webhooks). This can be useful for mirroring the state of some real-world device that can push its state to Homebridge Dummy.
 
 ### Attached Sensors
 
