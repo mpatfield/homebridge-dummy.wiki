@@ -37,8 +37,8 @@ There is also a `PING` operand type that allows you to set the state based on th
 - `type` - `PING`
 - `pingHost` - the host to ping, e.g. `192.168.0.1` or `example.com` or `aa:11:bb:22:cc:33`
 - `pingAvailability` - Indicates whether being `AVAILABLE` or `NOT_AVAILABLE` satisfies the condition
-- `pingInterval` - The raw interval to check the reachability of the above host (default 60 seconds)
-- `pingUnits` - The units to use for the interval above
+- `checkInterval` - The raw interval to check the reachability of the above host (default 60 seconds)
+- `checkUnits` - The units to use for the interval above
 
 This can be particularly useful for triggering events based on joining or leaving your local network.
 
@@ -64,8 +64,8 @@ Instead, it's recommended to choose one and use `autoReset`.
                 "type": "PING",
                 "pingHost": "192.168.1.42",
                 "pingAvailability": "AVAILABLE",
-                "pingInterval": 15,
-                "pingUnits": "SECONDS"
+                "checkInterval": 15,
+                "checkUnits": "SECONDS"
             }
         ]
     }
