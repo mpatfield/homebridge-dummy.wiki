@@ -11,6 +11,7 @@ By default, Homebridge Dummy will use the same SSL settings as Homebridge UI. Ho
 ```json
 "webhookConfig": {
   "port": "number",
+  "hostname": "string",
   "disableSSL": "boolean",
   "key": "string",
   "cert": "string",
